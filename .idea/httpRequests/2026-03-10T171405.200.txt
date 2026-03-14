@@ -1,0 +1,1 @@
+成功查询记录Pay(id=1, payNo=pay00000001, orderNo=ddadasxecc, userId=1, amount=9.90, deleted=0, createTime=Tue Mar 10 16:50:40 CST 2026, updateTime=Tue Mar 10 16:50:40 CST 2026)

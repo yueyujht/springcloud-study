@@ -1,0 +1,6 @@
+# 项目排除路径
+/cloud-api-common/target/
+/cloud-consumer-feign-order80/target/
+/cloud-consumer-order80/target/
+/cloud-provide-payment8001/target/
+/mybatis_generator2024/target/

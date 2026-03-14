@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: cloud-payment-service
+  cloud:
+    consul:
+      host: localhost
+      port: 8500
+      discovery:
+        service-name: ${spring.application.name}
+        prefer-ip-address: true  #优先使用服务ip进行注册
+        health-check-path: /actuator/health   # 健康检查
+        health-check-interval: 10s            # 心跳间隔
+      config:
+        profile-separator: '-' # default value is ","，we update '-'
+        format: YAML
+        watch:
+          wait-time: 30  # 监听时间更改为每30s动态刷新
+

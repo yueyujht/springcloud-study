@@ -1,0 +1,54 @@
+GET http://localhost:8001/pay/get/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-03-10T171405.200.txt
+
+###
+
+GET http://localhost:8001/pay/get/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-03-10T171125.500.json
+
+###
+
+GET http://localhost:8001/pay/get/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-03-10T170925.500.json
+
+###
+
+GET http://localhost:8001/pay/get/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-03-10T170650.500.json
+
+###
+
+GET http://localhost:8001/pay/get/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-03-10T170357.500.json
+
+###
+
+GET http://localhost:8001/pay/get/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-03-10T170314.500.json
+
+###
+
